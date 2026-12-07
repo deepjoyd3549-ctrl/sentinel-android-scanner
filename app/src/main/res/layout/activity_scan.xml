@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0A122A"
+    android:padding="24dp">
+
+    <!-- 1. BRAND HEADER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SENTINEL SCANNER"
+        android:textColor="#FF9900"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp" />
+
+    <!-- 2. SWEEPING LASER BEAM (Thinner, brighter, sleek) -->
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/scanProgress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:indeterminate="true"
+        app:indicatorColor="#E4572E"
+        app:trackColor="#10182D"
+        app:trackCornerRadius="2dp"
+        app:trackThickness="4dp" />
+
+    <!-- 3. TACTICAL STATUS TEXT -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ANALYZING NETWORK TRAFFIC..."
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp" />
+
+    <!-- 4. INSET TERMINAL SCREEN -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="32dp"
+        app:cardBackgroundColor="#030712"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:strokeColor="#2A3B5C"
+        app:strokeWidth="1.5dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- Terminal Header Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#0A122A"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:gravity="center_vertical">
+
+                <!-- Blinking Red Recording Dot (Simulated) -->
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@android:drawable/presence_online"
+                    android:backgroundTint="#FF4444"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SECURE DATA UPLINK // RAW"
+                    android:textColor="#64748B"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#2A3B5C"/>
+
+            <!-- The actual logs -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/scanResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#4ECCA3"
+                    android:fontFamily="monospace"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="6dp"
+                    android:text="> INIT SEQUENCE START...\n> SCANNING SUBNET...\n> WAITING FOR UPLINK..." />
+            </ScrollView>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- 5. PREMIUM ACTION BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- SAVE BUTTON (Gold) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveReportBtn"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="EXPORT INTELLIGENCE"
+            android:textColor="#0A122A"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            app:icon="@android:drawable/ic_menu_save"
+            app:iconTint="#0A122A"
+            app:iconGravity="textStart"
+            app:backgroundTint="#FFD700"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
+        <!-- ABORT BUTTON (Red) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="ABORT OPERATION"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            app:icon="@android:drawable/ic_menu_close_clear_cancel"
+            app:iconTint="#FFFFFF"
+            app:iconGravity="textStart"
+            app:backgroundTint="#BF3100"
+            app:cornerRadius="16dp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

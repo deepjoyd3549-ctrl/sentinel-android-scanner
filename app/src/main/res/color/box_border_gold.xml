@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- When you are tapping on it (Focused) = Bright Gold -->
+    <item android:color="#FFD700" android:state_focused="true" />
+
+    <!-- When you are NOT tapping on it (Unfocused) = Slightly dimmer Gold -->
+    <item android:color="#D4AF37" />
+</selector>

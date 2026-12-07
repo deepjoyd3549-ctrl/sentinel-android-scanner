@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "470271861153",
+    "project_id": "sentinel-iot-81214",
+    "storage_bucket": "sentinel-iot-81214.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470271861153:android:2fda3b93bd3cb0d2e3ebe0",
+        "android_client_info": {
+          "package_name": "com.project.sentinel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0aA_DF202Tu-STVx6aTaXMByfLI_vLr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

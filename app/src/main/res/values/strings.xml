@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Sentinel</string>
+    <string name="logo_text">SENTINEL</string>
+    <string name="admin_id_hint">Admin ID</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_authenticate">AUTHENTICATE</string>
+    <string name="err_empty_fields">Fields cannot be empty</string>
+    <string name="err_invalid_email">Invalid Admin ID format</string>
+    <string name="auth_success">Access Granted: Welcome Admin</string>
+    <string name="dashboard_title">SENTINEL DASHBOARD</string>
+    <string name="scan_network">SCAN NETWORK</string>
+    <string name="threat_intel">THREAT INTEL</string>
+    <string name="logout">LOGOUT</string>
+    <string name="admin_status">Status: Administrator</string>
+</resources>
